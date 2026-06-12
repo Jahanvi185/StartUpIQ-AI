@@ -1,0 +1,7 @@
+streamlit
+google-genai
+plotly
+pandas
+networkx
+python-dotenv
+fpdf2
